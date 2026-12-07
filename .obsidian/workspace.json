@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Hack The Box/Bedside.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Bedside"
             }
           }
         ]
@@ -187,6 +187,8 @@
   },
   "active": "3d69ec892707ae42",
   "lastOpenFiles": [
+    "README.md",
+    "Hack The Box/Bedside.md",
     "Hack The Box/Layover.md",
     "Pasted image 20261201145313.png"
   ]
