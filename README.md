@@ -7,4 +7,4 @@
 - Layover
 - Bedside
 ### Hard
-### Insange
+### Insane
