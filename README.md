@@ -5,5 +5,6 @@
 ### Medium
 
 - Layover
+- Bedside
 ### Hard
 ### Insange
