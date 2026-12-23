@@ -2,6 +2,8 @@
 
 ## Hack The Box
 ### Easy
+
+- Enigma
 ### Medium
 
 - Layover
